@@ -12,7 +12,9 @@ It is not best practice to have an aggregate internally depend on an external we
 
 The explicit convention that the DEE expects is that the Aggregate Root will expose methods named When that take a single parameter with the type of the command that they process and return a type that encompasses the outcome and any changes of aggregate state, e.g.
 
+'''
 public AccountCredited(CreditAccount command) { … }
+'''
 
 Additionally, it is expected that aggregates will segregate their business rules from their state updates and use the same object they return from the command to achieve this, using an internal method named Then; this approach gives both good separation of concerns and enable the DEE to use event sourcing to re-hydrate aggregates.  The Then method corresponding the When method above would be:
 
