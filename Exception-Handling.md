@@ -14,18 +14,23 @@ Exception events become part of the aggregate history, increment the aggregate v
 
 Exception events are configured as part of the bounded context model, e.g.
 
+```
 new BoundedContextModel()
     .WithAssembly<MyDomain>()
     .WithExceptionEvent<MyExceptionEvent>((e) => new MyExceptionEvent(e));
+```
 
 This will cause any exception caught by the DEE to be passed to a delegate that returns an instance of MyExceptionEvent. 
 
 More control is possible by defining an exception type, e.g.
+
+```
 .WithExceptionEvent<ArgumentException, MyDomainExceptionEvent>((e) => new MyDomainExceptionEvent(e))
+```
 
 This will return an object to be treated an event for any exception either of or descending from the exception type ArgumentException.
 
 NB the DEE will only generate one event per exception which will be the closest type match.
 
 ## Exception Handler Delegates
-Coming soon.
+Coming soon, maybe.
