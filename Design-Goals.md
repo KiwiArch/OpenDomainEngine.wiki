@@ -10,4 +10,6 @@ To achieve the second goal, the DEE can be configured to complete the processing
 
 The DEE can also be configured to run in a distributed and asynchronous manner and has supporting packages supporting Microsoft Service Fabric.  
 
+Next [[Conventions]]
+
 *honestly, it's simple once you learn to ignore all the complex bits.
