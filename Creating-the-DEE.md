@@ -12,3 +12,5 @@ var eventStore = new SqlEventStore()
 
 var domainEngine = DomainFactory.CreateDomainExecutionEngine(accountsModel, eventStore);
 ```
+
+Next [[Exception Handling]]
