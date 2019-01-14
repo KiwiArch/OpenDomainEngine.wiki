@@ -8,5 +8,7 @@ The implementation of these soon started to pick up technical approaches along t
 
 The domain engine came after these projects, as an experiment and sandbox for my own some of my colleagues ideas on how to avoid this in future projects as well as solving some of the technical problems we'd run into on those projects.  This wasn't intended as production code but versions prior to this have found there way into the wild and are running 24/7 services quit happily.
 
+[[Design Goals]]
+
 
 
