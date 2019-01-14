@@ -1,4 +1,4 @@
-The Domain Execution Engine, henceforth referred to as DEE, is a simple* encapsulated infrastructure implementation to support applications developed follow Domain Drive Design principals.  Its intention is to provide the infrastructure necessary to run a typical best practice DDD implementation in a simple manner that does not bleed in to implementation of the domain objects themselves.  
+The Domain Execution Engine, henceforth referred to as DEE, is a simple* encapsulated infrastructure implementation to support applications developed following Domain Drive Design principals.  Its intention is to provide the infrastructure necessary to run a typical best practice DDD implementation in a simple manner that does not bleed in to implementation of the domain objects themselves.  
 
 The DEE has two principal design goals:
 1. To allow compilation and unit testing of the domain layer objects without having any need to reference or stub any infrastructure. 
