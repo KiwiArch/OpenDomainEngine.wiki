@@ -8,7 +8,7 @@ To achieve the first goal, the DEE relies on convention and hexagonal architectu
 
 To achieve the second goal, the DEE can be configured to complete the processing of a command, its event and any follow on commands and events within the same bounded context all within a single synchronous method call that returns the aggregated list of domain events produced in response to the originating command.  It also takes responsibility of ensuring the state of the aggregates and event handlers are persisted, provides idem-potency and correlates all messages in a command chain.
 
-The DEE can also be configured to run in a distributed and asynchronous manner and has supporting packages supporting Microsoft Service Fabric.  
+The DEE can also be configured to run in a distributed and asynchronous manner and has supporting packages for Microsoft Service Fabric, Event Bus and GYES.  
 
 Next [[Conventions]]
 
