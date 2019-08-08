@@ -1,4 +1,4 @@
-Ode relies on the domain model being implanted following certain conventions, these are configurable but the default convention follows typical C# approaches used by solution following DDD and using CQRS type architectural approaches. 
+Ode relies on the domain model being implanted following certain conventions, these are configurable but the default convention follows typical C# approaches used by solutions following DDD and using CQRS type architectural approaches. 
 
 The conventions take the form of design approaches and naming standards that the domain implementation must follow.
 
