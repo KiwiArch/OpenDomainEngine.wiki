@@ -35,7 +35,7 @@ private AccountCredited Then(AccountCredited stateChange) { … }
 
 ## Returning Multiple Events
 
-Whilst it’s not recommended to do commonly, aggregates can return multiple events from a single command.  The DEE examines the object returned from a command method and extracts any members that match event types and publishes these as separate events.
+Whilst I try to avoid this, aggregates can return multiple events from a single command.  The DEE examines the object returned from a command method and extracts any members that match event types and publishes these as separate events.
 
 In the following example two events are returned from a command method by containing them in a generic Tuple class, the matching Then methods are enough for DEE will identify these as events types and publish them separately.  The container Tuple itself has no Then method or other event handlers and therefore isn’t published.
 
